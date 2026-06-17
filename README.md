@@ -1,4 +1,4 @@
-📚 Project DBMS
+ Project DBMS
 
 <div align="center">
 
