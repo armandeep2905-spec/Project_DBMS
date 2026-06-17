@@ -4,7 +4,7 @@
 
 Full-Stack Booking & Resource Management System
 
-Built with React • Node.js • Express • PostgreSQL
+Built with Javascript • PostgreSQL
 
 A modern database-driven application demonstrating DBMS concepts, authentication, CRUD operations, relational database design, and full-stack development.
 
